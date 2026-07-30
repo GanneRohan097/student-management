@@ -8,5 +8,11 @@
 //
 int count_character_occurrences(const char *str, char c) {
     // TODO: Implement this function
-    return 0;
+    int c=0;
+    for(int i=0;str[i]!='\0';i++){
+        if(str[i]==c){
+            c++;
+        }
+    }
+    return c;
 }

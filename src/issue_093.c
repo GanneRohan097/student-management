@@ -8,5 +8,9 @@
 //
 int find_character_position(const char *str, char c) {
     // TODO: Implement this function
-    return 0;
+    if(str==NULL) return -1;
+    for(int i=0;str[i]!='\0';i++){
+        if(str[i]==c) return i;
+    }
+    return -1;
 }
